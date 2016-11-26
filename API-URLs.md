@@ -1,19 +1,13 @@
 This page lists a tree of the URLs we will have, and a detailed description for each endpoint further below.
 
 ## URL structure
-* /v1/ -- API version 1
-   * /users/ -- Namespace for getting information about users. 
-           * GET /me -- Gets information about the currently authenticated user (if applicable)
-               * Returns a user object or a 404.
-           * GET /?name=&lt;name&gt; -- Single user record, by URL parameters as filters
-               * Returns users matching the filters.
-       * /search/ -- Namespace for searching for users
-           * POST /type=filter -- Searches for users using a json search object
-               * Takes as parameter a JSON search object (see below)
-               * Returns a (paginated) list of users.
-           * POST /?type=string -- Searches for users using a search string
-               * Takes a full-text search string. 
-               * Returns a (paginated) list of users.
+* `/v1` -- API version 1
+   * `/users` -- Namespace for getting information about users.
+           * GET `?tl=<expression>` -- Filters the user list by the given expression
+           * GET `/me` -- Gets information about the currently authenticated user (or a 404)
+           * GET `/<name>` -- Single user record, by username
+               * GET `/image` -- Returns the users' image
+
 
 ## Search format
 The search format is based on the following abstract grammar. Everything starting with // is a comment. 
