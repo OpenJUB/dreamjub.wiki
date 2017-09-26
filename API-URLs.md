@@ -3,10 +3,10 @@ This page lists a tree of the URLs we will have, and a detailed description for 
 ## URL structure
 * `/v1` -- API version 1
    * `/users` -- Namespace for getting information about users.
-           * GET `?tl=<expression>` -- Filters the user list by the given expression
-           * GET `/me` -- Gets information about the currently authenticated user (or a 404)
-           * GET `/<name>` -- Single user record, by username
-               * GET `/image` -- Returns the users' image
+      * GET `?tl=<expression>` -- Filters the user list by the given expression
+      * GET `/me` -- Gets information about the currently authenticated user (or a 404)
+      * GET `/<name>` -- Single user record, by username
+         * GET `/image` -- Returns the users' image
 
 
 ## Search format
